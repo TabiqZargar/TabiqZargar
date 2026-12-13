@@ -99,6 +99,6 @@ Check out my [repositories](https://github.com/tabiqzargar?tab=repositories) to 
 
 <br /><br />
 
-<sub>Less noise. More building.</sub>
+<sub>Less noise.  More building.</sub>
 
 </div>
