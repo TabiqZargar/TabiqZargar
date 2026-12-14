@@ -1,6 +1,6 @@
  <div align="center">
 
-  <img width="450" alt="Tabiq banner" src="https://github.com/user-attachments/assets/dcd9272b-2f5c-4885-ab5b-b325e4130d96" />
+  <img width="650" alt="Tabiq banner" src="https://github.com/user-attachments/assets/dcd9272b-2f5c-4885-ab5b-b325e4130d96" />
 
   
 
